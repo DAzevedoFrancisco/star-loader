@@ -1,0 +1,81 @@
+{
+  "expo": {
+    "name": "PoupeFacil",
+    "slug": "poupe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "poupe",
+    "primaryColor": "#0EBE7A",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0EBE7A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.poupe.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.poupe.app",
+      "versionCode": 3,
+      "adaptiveIcon": {
+        "backgroundColor": "#0EBE7A",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "androidStatusBar": {
+      "barStyle": "light-content",
+      "backgroundColor": "#067A52"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0EBE7A",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#0EBE7A",
+          "defaultChannel": "reminders"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O PoupeFacil usa a galeria para a tua foto de perfil.",
+          "cameraPermission": "O PoupeFacil usa a câmara para a tua foto de perfil.",
+          "microphonePermission": false
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "buildArchs": ["armeabi-v7a", "arm64-v8a"]
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "267e943d-9083-490d-ab28-7a87fcc65c29"
+      }
+    }
+  }
+}
